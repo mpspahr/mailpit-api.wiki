@@ -2,7 +2,7 @@
 
 # Interface: MailpitAttachmentRequest
 
-Defined in: [index.ts:25](https://github.com/mpspahr/mailpit-api/blob/7ea748c427f2323dbd18bf2530690ea7e7e99148/src/index.ts#L25)
+Defined in: [index.ts:25](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L25)
 
 Represents an attachment for a request.
 
@@ -10,7 +10,7 @@ Represents an attachment for a request.
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="content"></a> `Content` | `string` | Base64-encoded string for the file content | [index.ts:27](https://github.com/mpspahr/mailpit-api/blob/7ea748c427f2323dbd18bf2530690ea7e7e99148/src/index.ts#L27) |
-| <a id="contentid"></a> `ContentID?` | `string` | Optional Content-ID (cid) for attachment. If this field is set then the file is attached inline. | [index.ts:29](https://github.com/mpspahr/mailpit-api/blob/7ea748c427f2323dbd18bf2530690ea7e7e99148/src/index.ts#L29) |
-| <a id="contenttype"></a> `ContentType?` | `string` | Optional Content Type for the the attachment. If this field is not set (or empty) then the content type is automatically detected. | [index.ts:31](https://github.com/mpspahr/mailpit-api/blob/7ea748c427f2323dbd18bf2530690ea7e7e99148/src/index.ts#L31) |
-| <a id="filename"></a> `Filename` | `string` | Filename for the attachement | [index.ts:33](https://github.com/mpspahr/mailpit-api/blob/7ea748c427f2323dbd18bf2530690ea7e7e99148/src/index.ts#L33) |
+| <a id="content"></a> `Content` | `string` | Base64-encoded string for the file content | [index.ts:27](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L27) |
+| <a id="contentid"></a> `ContentID?` | `string` | Optional Content-ID (cid) for attachment. If this field is set then the file is attached inline. | [index.ts:29](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L29) |
+| <a id="contenttype"></a> `ContentType?` | `string` | Optional Content Type for the the attachment. If this field is not set (or empty) then the content type is automatically detected. | [index.ts:31](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L31) |
+| <a id="filename"></a> `Filename` | `string` | Filename for the attachement | [index.ts:33](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L33) |

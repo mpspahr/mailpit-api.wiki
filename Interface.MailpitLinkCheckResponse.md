@@ -2,7 +2,7 @@
 
 # Interface: MailpitLinkCheckResponse
 
-Defined in: [index.ts:329](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L329)
+Defined in: [index.ts:335](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L335)
 
 Response from the [linkCheck()](../wiki/Class.MailpitClient#linkcheck) API containing link check results.
 
@@ -10,5 +10,5 @@ Response from the [linkCheck()](../wiki/Class.MailpitClient#linkcheck) API conta
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="errors"></a> `Errors` | `number` | Total number of errors | [index.ts:331](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L331) |
-| <a id="links"></a> `Links` | `object`[] | Tested links | [index.ts:333](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L333) |
+| <a id="errors"></a> `Errors` | `number` | Total number of errors | [index.ts:337](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L337) |
+| <a id="links"></a> `Links` | `object`[] | Tested links | [index.ts:339](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L339) |

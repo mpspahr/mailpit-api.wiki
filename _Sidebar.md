@@ -29,3 +29,4 @@
 - [MailpitSendRequest](../wiki/Interface.MailpitSendRequest)
 - [MailpitSetTagsRequest](../wiki/Interface.MailpitSetTagsRequest)
 - [MailpitSpamAssassinResponse](../wiki/Interface.MailpitSpamAssassinResponse)
+- [MailpitTimeZoneRequest](../wiki/Interface.MailpitTimeZoneRequest)

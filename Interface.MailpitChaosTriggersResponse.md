@@ -2,7 +2,7 @@
 
 # Interface: MailpitChaosTriggersResponse
 
-Defined in: [index.ts:398](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L398)
+Defined in: [index.ts:406](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L406)
 
 Response for the [setChaosTriggers()](../wiki/Class.MailpitClient#setchaostriggers) and [getChaosTriggers()](../wiki/Class.MailpitClient#getchaostriggers) APIs containing the current chaos triggers.
 
@@ -10,6 +10,6 @@ Response for the [setChaosTriggers()](../wiki/Class.MailpitClient#setchaostrigge
 
 | Property | Type | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="authentication"></a> `Authentication` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Authentication trigger for Chaos | [index.ts:400](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L400) |
-| <a id="recipient"></a> `Recipient` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Recipient trigger for Chaos | [index.ts:402](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L402) |
-| <a id="sender"></a> `Sender` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Sender trigger for Chaos | [index.ts:404](https://github.com/mpspahr/mailpit-api/blob/0628b3821b19c9ef8b5d255311fd992ec2c465a0/src/index.ts#L404) |
+| <a id="authentication"></a> `Authentication` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Authentication trigger for Chaos | [index.ts:408](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L408) |
+| <a id="recipient"></a> `Recipient` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Recipient trigger for Chaos | [index.ts:410](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L410) |
+| <a id="sender"></a> `Sender` | [`MailpitChaosTrigger`](../wiki/Interface.MailpitChaosTrigger) | Sender trigger for Chaos | [index.ts:412](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L412) |

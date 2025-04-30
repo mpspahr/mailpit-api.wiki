@@ -33,3 +33,4 @@
 | [MailpitSendRequest](../wiki/Interface.MailpitSendRequest) | Request parameters for the [sendMessage()](../wiki/Class.MailpitClient#sendmessage) API. |
 | [MailpitSetTagsRequest](../wiki/Interface.MailpitSetTagsRequest) | Request parameters for the [setTags()](../wiki/Class.MailpitClient#settags) API. |
 | [MailpitSpamAssassinResponse](../wiki/Interface.MailpitSpamAssassinResponse) | Response from the [spamAssassinCheck()](../wiki/Class.MailpitClient#spamassassincheck) API containing containing SpamAssassin check results. |
+| [MailpitTimeZoneRequest](../wiki/Interface.MailpitTimeZoneRequest) | Common request parameters for APIs with a search query and time zone option |

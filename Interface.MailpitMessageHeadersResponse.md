@@ -2,7 +2,7 @@
 
 # Interface: MailpitMessageHeadersResponse
 
-Defined in: [index.ts:225](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L225)
+Defined in: [index.ts:236](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L236)
 
 Response for the [getMessageHeaders()](../wiki/Class.MailpitClient#getmessageheaders) API containing message headers
 

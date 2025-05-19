@@ -2,7 +2,7 @@
 
 # Class: MailpitClient
 
-Defined in: [index.ts:432](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L432)
+Defined in: [index.ts:443](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L443)
 
 Client for interacting with the [Mailpit API](https://mailpit.axllent.org/docs/api-v1/).
 
@@ -20,7 +20,7 @@ console.log(await mailpit.getInfo());
 
 > **new MailpitClient**(`baseURL`, `auth?`): `MailpitClient`
 
-Defined in: [index.ts:453](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L453)
+Defined in: [index.ts:464](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L464)
 
 Creates an instance of MailpitClient.
 
@@ -56,7 +56,7 @@ const mailpit = new MailpitClient("http://localhost:8025", {
 
 > **deleteMessages**(`deleteRequest?`): `Promise`\<`string`\>
 
-Defined in: [index.ts:786](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L786)
+Defined in: [index.ts:797](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L797)
 
 Delete individual or all messages.
 
@@ -92,7 +92,7 @@ await mailpit.deleteMessages({ IDs: ["1", "2", "3"] });
 
 > **deleteMessagesBySearch**(`search`): `Promise`\<`string`\>
 
-Defined in: [index.ts:830](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L830)
+Defined in: [index.ts:841](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L841)
 
 Delete all messages matching a search.
 
@@ -125,7 +125,7 @@ await mailpit.deleteMessagesBySearch({query: "from:example.test"});
 
 > **deleteTag**(`tag`): `Promise`\<`string`\>
 
-Defined in: [index.ts:964](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L964)
+Defined in: [index.ts:975](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L975)
 
 Deletes a tag from all messages.
 
@@ -154,7 +154,7 @@ This does NOT delete any messages
 
 > **getAttachmentThumbnail**(`id`, `partID`): `Promise`\<[`MailpitAttachmentDataResponse`](../wiki/Interface.MailpitAttachmentDataResponse)\>
 
-Defined in: [index.ts:630](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L630)
+Defined in: [index.ts:641](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L641)
 
 Generates a cropped 180x120 JPEG thumbnail of an image attachment from a message.
 Only image attachments are supported.
@@ -193,7 +193,7 @@ if (message.Attachments.length) {
 
 > **getChaosTriggers**(): `Promise`\<[`MailpitChaosTriggersResponse`](../wiki/Interface.MailpitChaosTriggersResponse)\>
 
-Defined in: [index.ts:980](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L980)
+Defined in: [index.ts:991](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L991)
 
 Retrieves the current Chaos triggers configuration (if enabled).
 
@@ -219,7 +219,7 @@ const triggers = await mailpit.getChaosTriggers();
 
 > **getConfiguration**(): `Promise`\<[`MailpitConfigurationResponse`](../wiki/Interface.MailpitConfigurationResponse)\>
 
-Defined in: [index.ts:535](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L535)
+Defined in: [index.ts:546](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L546)
 
 Retrieves the configuration of the Mailpit web UI.
 
@@ -245,7 +245,7 @@ const config = await mailpit.getConfiguration();
 
 > **getInfo**(): `Promise`\<[`MailpitInfoResponse`](../wiki/Interface.MailpitInfoResponse)\>
 
-Defined in: [index.ts:520](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L520)
+Defined in: [index.ts:531](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L531)
 
 Retrieves information about the Mailpit instance.
 
@@ -267,7 +267,7 @@ const info = await mailpit.getInfo();
 
 > **getMessageAttachment**(`id`, `partID`): `Promise`\<[`MailpitAttachmentDataResponse`](../wiki/Interface.MailpitAttachmentDataResponse)\>
 
-Defined in: [index.ts:594](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L594)
+Defined in: [index.ts:605](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L605)
 
 Retrieves a specific attachment from a message.
 
@@ -300,7 +300,7 @@ if (message.Attachments.length) {
 
 > **getMessageHeaders**(`id`): `Promise`\<[`MailpitMessageHeadersResponse`](../wiki/Interface.MailpitMessageHeadersResponse)\>
 
-Defined in: [index.ts:570](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L570)
+Defined in: [index.ts:581](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L581)
 
 Retrieves the headers of a specific message.
 
@@ -332,7 +332,7 @@ const headers = await mailpit.getMessageHeaders();
 
 > **getMessageSource**(`id`): `Promise`\<`string`\>
 
-Defined in: [index.ts:659](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L659)
+Defined in: [index.ts:670](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L670)
 
 Retrieves the full email message source as plain text.
 
@@ -360,7 +360,7 @@ const messageSource = await mailpit.getMessageSource();
 
 > **getMessageSummary**(`id`): `Promise`\<[`MailpitMessageSummaryResponse`](../wiki/Interface.MailpitMessageSummaryResponse)\>
 
-Defined in: [index.ts:550](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L550)
+Defined in: [index.ts:561](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L561)
 
 Retrieves a summary of a specific message and marks it as read.
 
@@ -388,7 +388,7 @@ const message = await mailpit.getMessageSummary();
 
 > **getTags**(): `Promise`\<`string`[]\>
 
-Defined in: [index.ts:906](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L906)
+Defined in: [index.ts:917](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L917)
 
 Retrieves a list of all the unique tags.
 
@@ -410,7 +410,7 @@ const tags = await mailpit.getTags();
 
 > **htmlCheck**(`id`): `Promise`\<[`MailpitHTMLCheckResponse`](../wiki/Interface.MailpitHTMLCheckResponse)\>
 
-Defined in: [index.ts:847](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L847)
+Defined in: [index.ts:858](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L858)
 
 Performs an HTML check on a specific message.
 
@@ -438,7 +438,7 @@ const htmlCheck = await mailpit.htmlCheck();
 
 > **linkCheck**(`id`, `follow`): `Promise`\<[`MailpitLinkCheckResponse`](../wiki/Interface.MailpitLinkCheckResponse)\>
 
-Defined in: [index.ts:867](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L867)
+Defined in: [index.ts:878](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L878)
 
 Performs a link check on a specific message.
 
@@ -467,7 +467,7 @@ const linkCheck = await mailpit.linkCheck();
 
 > **listMessages**(`start`, `limit`): `Promise`\<[`MailpitMessagesSummaryResponse`](../wiki/Interface.MailpitMessagesSummaryResponse)\>
 
-Defined in: [index.ts:721](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L721)
+Defined in: [index.ts:732](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L732)
 
 Retrieves a list of message summaries ordered from newest to oldest.
 
@@ -504,7 +504,7 @@ const messages = await.listMessages();
 
 > **releaseMessage**(`id`, `relayTo`): `Promise`\<`string`\>
 
-Defined in: [index.ts:676](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L676)
+Defined in: [index.ts:687](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L687)
 
 Release a message via a pre-configured external SMTP server.
 
@@ -538,7 +538,7 @@ const message = await mailpit.releaseMessage("latest", ["user1@example.test", "u
 
 > **renameTag**(`tag`, `newTagName`): `Promise`\<`string`\>
 
-Defined in: [index.ts:946](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L946)
+Defined in: [index.ts:957](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L957)
 
 Renames an existing tag.
 
@@ -572,7 +572,7 @@ await mailpit.renameTag("Old Tag Name", "New Tag Name");
 
 > **renderMessageHTML**(`id`, `embed?`): `Promise`\<`string`\>
 
-Defined in: [index.ts:1028](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L1028)
+Defined in: [index.ts:1039](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L1039)
 
 Renders the HTML part of a specific message which can be used for UI integration testing.
 
@@ -606,7 +606,7 @@ const html = await mailpit.renderMessageHTML();
 
 > **renderMessageText**(`id`): `Promise`\<`string`\>
 
-Defined in: [index.ts:1046](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L1046)
+Defined in: [index.ts:1057](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L1057)
 
 Renders just the message's text part which can be used for UI integration testing.
 
@@ -634,7 +634,7 @@ const html = await mailpit.renderMessageText();
 
 > **searchMessages**(`search`): `Promise`\<[`MailpitMessagesSummaryResponse`](../wiki/Interface.MailpitMessagesSummaryResponse)\>
 
-Defined in: [index.ts:809](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L809)
+Defined in: [index.ts:820](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L820)
 
 Retrieve messages matching a search, sorted by received date (descending).
 
@@ -672,7 +672,7 @@ const messages = await mailpit.searchMessages({query: "from:example.test"});
 
 > **sendMessage**(`sendReqest`): `Promise`\<[`MailpitSendMessageConfirmationResponse`](../wiki/Interface.MailpitSendMessageConfirmationResponse)\>
 
-Defined in: [index.ts:698](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L698)
+Defined in: [index.ts:709](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L709)
 
 Sends a message
 
@@ -704,7 +704,7 @@ await mailpit.sendMessage(
 
 > **setChaosTriggers**(`triggers`): `Promise`\<[`MailpitChaosTriggersResponse`](../wiki/Interface.MailpitChaosTriggersResponse)\>
 
-Defined in: [index.ts:999](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L999)
+Defined in: [index.ts:1010](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L1010)
 
 Sets and/or resets the Chaos triggers configuration (if enabled).
 
@@ -739,7 +739,7 @@ const triggers = await mailpit.setChaosTriggers({ Sender: { ErrorCode: 451, Prob
 
 > **setReadStatus**(`readStatus`, `params?`): `Promise`\<`string`\>
 
-Defined in: [index.ts:761](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L761)
+Defined in: [index.ts:772](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L772)
 
 Set the read status of messages.
 
@@ -789,7 +789,7 @@ await mailpit.setReadStatus({ Search: "after:2025-04-30", Read: true }, { tz: "A
 
 > **setTags**(`request`): `Promise`\<`string`\>
 
-Defined in: [index.ts:927](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L927)
+Defined in: [index.ts:938](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L938)
 
 Sets and removes tag(s) on message(s). This will overwrite any existing tags for selected message database IDs.
 
@@ -825,7 +825,7 @@ await mailpit.setTags({ IDs: ["1", "2", "3"]});
 
 > **spamAssassinCheck**(`id`): `Promise`\<[`MailpitSpamAssassinResponse`](../wiki/Interface.MailpitSpamAssassinResponse)\>
 
-Defined in: [index.ts:888](https://github.com/mpspahr/mailpit-api/blob/e965bd57f29e9524ca272fd35832a3c36d77868a/src/index.ts#L888)
+Defined in: [index.ts:899](https://github.com/mpspahr/mailpit-api/blob/310c59e4af1faf3e8424963d902178721d2f6d86/src/index.ts#L899)
 
 Performs a SpamAssassin check (if enabled) on a specific message.
 
